@@ -125,4 +125,6 @@ On Linux, tkinter may have to be installed separately (e.g. `sudo apt install py
 
 - Developed by Tobias Baumann ([RaptorSDS](https://github.com/RaptorSDS/))
 - Uses [smllib](https://pypi.org/project/smllib/) by spaceman_spiff (GNU General Public License v3 or later, GPLv3+)
-- This program is licensed under the [GNU General Public License](LICENSE).
+- Uses PyQt5/PyQt6 (GPL v3) for the Qt versions
+- This program is licensed under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE). Because smllib and PyQt are
+  GPL-licensed and are bundled into the EXE builds, the program has to stay under the GPL.

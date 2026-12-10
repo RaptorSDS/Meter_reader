@@ -1,3 +1,11 @@
+# Meter Reader - Smart Meter Ausleser
+# Copyright (C) 2024 Tobias Baumann (https://github.com/RaptorSDS/)
+#
+# This program is free software: you can redistribute it and/or modify it under the terms of
+# the GNU General Public License version 3, see LICENSE.
+# Additional term according to section 7(b) GPLv3: the author attribution above must be
+# preserved in all copies and modified versions, see NOTICE.md.
+
 import sys
 import serial
 import time
@@ -199,9 +207,11 @@ class SmartMeterReader(QMainWindow):
             "Entwickelt von Tobias Baumann\n"
             "GitHub: https://github.com/RaptorSDS/\n"
             "Hilfe durch Claude AI 3.5 / ChatGPT 3o_high\n\n"
-            "Dieses Programm steht unter der GNU General Public License (GPL).\n\n"
+            "Dieses Programm steht unter der GNU General Public License Version 3 (GPLv3).\n"
+            "Zusatzbedingung nach GPLv3 Abschnitt 7(b): Der Autor muss in allen\n"
+            "Kopien und abgeleiteten Versionen genannt bleiben (siehe NOTICE.md).\n\n"
             "Verwendete Bibliotheken:\n"
-            "- smllib von spaceman_spiff (GNU License)\n"
+            "- smllib von spaceman_spiff (GPLv3+)\n"
             "- PyQt6 für die Benutzeroberfläche\n\n"
             "Hinweise:\n"
             "- Stoppbits sind fest auf 1 eingestellt\n"

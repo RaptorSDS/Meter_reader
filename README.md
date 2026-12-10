@@ -125,4 +125,8 @@ On Linux, tkinter may have to be installed separately (e.g. `sudo apt install py
 
 - Developed by Tobias Baumann ([RaptorSDS](https://github.com/RaptorSDS/))
 - Uses [smllib](https://pypi.org/project/smllib/) by spaceman_spiff (GNU General Public License v3 or later, GPLv3+)
-- This program is licensed under the [GNU General Public License](LICENSE).
+- This program is licensed under the [GNU General Public License version 3](LICENSE).
+
+**Author attribution required:** As an additional term under section 7(b) of the GPLv3, the author
+*Tobias Baumann (https://github.com/RaptorSDS/)* must stay named in all copies and modified versions:
+in the source code, in [NOTICE.md](NOTICE.md) and in the program's Info window. See [NOTICE.md](NOTICE.md) for the exact wording.

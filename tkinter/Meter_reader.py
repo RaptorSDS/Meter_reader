@@ -173,7 +173,7 @@ class SmartMeterReader:
             "Entwickelt von Tobias Baumann\n"
             "GitHub: https://github.com/RaptorSDS/\n"
             "Hilfe durch Claude AI 3.5 / ChatGPT 3o_high\n\n"
-            "Dieses Programm steht unter der GNU General Public License Version 3 (GPLv3).\n"
+            "Dieses Programm steht unter der GNU General Public License v3.0 (GPL-3.0).\n"
             "Zusatzbedingung nach GPLv3 Abschnitt 7(b): Der Autor muss in allen\n"
             "Kopien und abgeleiteten Versionen genannt bleiben (siehe NOTICE.md).\n\n"
             "Verwendete Bibliotheken:\n"
